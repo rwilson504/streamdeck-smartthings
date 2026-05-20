@@ -1,0 +1,17 @@
+# Marketplace sync cache (clone of agent-plugins-personal)
+.marketplace-cache/
+
+# --- Private marketplace content (kept local, pulled via .marketplace-cache) ---
+# Agents, skills, and prompts come from a private marketplace. Don't publish them.
+.github/agents/
+.github/skills/
+.github/prompts/
+
+# Marketplace-sync CI workflow + scripts only matter when the above are tracked.
+.github/workflows/marketplace-sync-check.yml
+.github/scripts/sync-agents.ps1
+.github/scripts/install-hooks.ps1
+.github/hooks/
+
+# Private marketplace-sync instructions (kept as a .local.md sidecar)
+.github/copilot-instructions.local.md
